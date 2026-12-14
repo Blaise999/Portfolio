@@ -23,26 +23,6 @@ export default function RootLayout({ children }) {
     <html lang="en" className={`${syne.variable} ${manrope.variable} ${jetbrains.variable}`}>
       <body className="font-body">
         {children}
-
-        {/* VISITOR TRACKER — silently logs IP / city / country on every page load */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              if (typeof window !== 'undefined' && !sessionStorage.getItem('bt_tracked')) {
-                fetch('/api/track', {
-                  method: 'POST',
-                  headers: { 'Content-Type': 'application/json' },
-                  body: JSON.stringify({
-                    ref: document.referrer || 'direct',
-                    path: window.location.pathname,
-                    ua: navigator.userAgent,
-                    screen: window.innerWidth + 'x' + window.innerHeight,
-                  }),
-                }).then(() => sessionStorage.setItem('bt_tracked', '1')).catch(() => {});
-              }
-            `,
-          }}
-        />
       </body>
     </html>
   );
