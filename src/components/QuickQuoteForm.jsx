@@ -20,7 +20,7 @@ const PROJECT_TYPES = [
 const BUDGETS = ["< $500", "$500 – $2k", "$2k – $5k", "$5k – $10k", "$10k+", "Let's discuss"];
 
 // WhatsApp number — update once in this constant
-const WA_NUMBER = "2349027475360";
+const WA_NUMBER = "2349130827339";
 
 export default function QuickQuoteForm() {
   const [form, setForm] = useState({

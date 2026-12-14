@@ -6,7 +6,7 @@ export const socials = [
   { name: "Threads", handle: "@b_techhhh", url:"https://www.threads.com/@b_techhhh?igshid=NTc4MTIwNjQ2YQ==", platform: "threads" },
 ];
 
-export const whatsappNumber = "2349027475360"; // Replace with your actual WhatsApp number
+export const whatsappNumber = "2349130827339"; // International format for WhatsApp
 
 export const techStack = [
   "Next.js", "React", "TypeScript", "Solidity", "Tailwind CSS",

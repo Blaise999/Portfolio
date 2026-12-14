@@ -1,246 +1,1069 @@
 export const projects = [
   {
-    id: "aurelia-hotel",
-    title: "Aurelia Hotel",
-    subtitle: "Boutique Hospitality & Reservations Platform",
-    year: "2026",
-    tags: ["Next.js", "Paystack", "QR Booking", "Tailwind", "Framer Motion", "Node.js"],
-    color: "#c5a572",
-    hero: "aurelia-hotel_hero-stay-where-quiet_desktop.webp",
-    description: "A boutique hotel website for a twelve-room property in Independence Layout, Enugu — built around a single deliberate idea: 'Stay where it's quiet.' The platform handles the entire reservation lifecycle without a heavy PMS: guests pick from four room categories (Garden Room ₦35,000, Deluxe Room ₦55,000, Executive Suite ₦95,000, Premier — Long View), select dates and guests, pay a 60% Paystack deposit (cards, transfer, USSD), and receive a QR booking reference by email that reception scans at arrival with the balance settled at checkout. The visual language is editorial and unhurried — a three-slide cinematic hero, a 103-image gallery split across Rooms and Lobby, three current offers (Weekend Escape, Long Stay, Mid-week Rate), a five-amenity strip (24/7 reception, secure parking, free Wi-Fi, courtyard restaurant & bar, airport pickup, standby power), and a location module showing 5 min walk to Independence Layout, 12 min by car to Akanu Ibiam Airport.",
-    architecture: [
-      "Three-slide cinematic hero with synchronized fade-blur transitions — Stay where it's quiet → Twelve rooms, one courtyard → Pay 60% online, show your QR, each anchored to a different photograph and pacing the brand's tone",
-      "Four-step QR booking flow: Choose room → Pay 60% deposit on Paystack → Receive QR code by email → Show at reception, settle remainder at checkout — engineered to drop friction so guests confirm in under two minutes",
-      "Paystack deposit integration with split-payment logic — 60% captured online, 40% reconciled at reception via Paystack reference lookup, with WhatsApp confirmation echoed to both guest and the front-desk number for redundancy",
-      "Room catalog: four categories with sleeps count, bed configuration, key amenity (marble bath, soaking tub, separate sitting room), and a 'Best for' tag (short stays, couples, business travellers) — driving the right guest to the right room before the price page",
-      "103-image gallery sliced into Rooms and Lobby collections with category badges, lazy-loaded responsive images, and a 'Browse all 103 images' deep link into the full gallery page",
-      "Three live offers engine: Weekend Escape (20% off Fri–Sun, Deluxe, through July 2026), Long Stay (8th night free on any 7-night booking), Mid-week Rate (lower Sun–Thu for 3+ nights) — each rendered as an editorial card with photo, validity window, and read-more deep link",
-      "WhatsApp concierge surface: floating widget plus inline CTAs on hero, room cards, contact, and footer — every WhatsApp link prefilled with a context-aware message ('Hello, I'd like to make a booking enquiry' vs 'I have a question about my stay')",
-      "Sticky multi-field availability bar — Check-in, Check-out, Guests, Room — collapses into a single 'Check Availability' button on mobile and stays pinned over the hero on desktop so date-shopping never requires scrolling back",
-      "Location module with five distance pins (Akanu Ibiam Airport 12 min, Independence Layout 5 min walk, Polo Park Mall 8 min, Government House 10 min, Michael Okpara Square 15 min) plus an 'Open in Google Maps' deep link wired to a precise lat-lng",
+    "id": "aurelia-hotel",
+    "title": "Aurelia Hotel",
+    "subtitle": "What will the stay cost, and what’s due today?",
+    "year": "2026",
+    "tags": [
+      "Next.js",
+      "Paystack",
+      "QR Booking",
+      "Tailwind",
+      "Framer Motion",
+      "Node.js"
     ],
-    screens: [
-      { name: "Hero — Stay Where It's Quiet", file: "aurelia-hotel_hero-stay-where-quiet_desktop.webp", desc: "Three-slide cinematic intro — 'Stay where it's quiet' over courtyard architecture with sticky availability bar" },
-      { name: "Pay 60% — Show QR", file: "aurelia-hotel_pay-60-percent-qr_desktop.webp", desc: "Third slide of the hero rotation — booking flow explained over a warm Deluxe Room shot, reserve & WhatsApp CTAs" },
-      { name: "Inside the Hotel", file: "aurelia-hotel_inside-the-hotel_desktop.webp", desc: "A hundred small details — horizontal scrolling gallery, Rooms category, lazy-loaded responsive grid" },
-      { name: "In Pictures Gallery", file: "aurelia-hotel_in-pictures_desktop.webp", desc: "Editorial gallery section — 103 photographs across rooms, restaurant, courtyard, with deep-link to full gallery" },
-      { name: "Current Offers", file: "aurelia-hotel_quiet-ways-offers_desktop.webp", desc: "Three live offers — Weekend Escape 20% off, Long Stay 8th night free, Mid-week Rate Sun–Thu" },
-      { name: "A Look Around", file: "aurelia-hotel_a-look-around_desktop.webp", desc: "Transition section into 103-image gallery — dark courtyard band, editorial pacing, 'Browse all 103 images' CTA" },
+    "color": "#c5a572",
+    "hero": "aurelia-hotel_hero-stay-where-quiet_desktop.webp",
+    "description": "I’m building Aurelia’s booking pages around two figures guests can easily mix up: the full cost of the stay and the deposit needed to hold the room.",
+    "architecture": [
+      "Room categories include the information a guest needs to compare them, including sleeping arrangements, amenities and who each room might suit.",
+      "The deposit and booking-reference steps are explained before arrival, so guests know what happens after they reserve.",
+      "Separate room and hotel photographs let visitors look beyond the first image and get a better feel for the property.",
+      "Offers and WhatsApp contact give guests a few ways to continue, whether they are ready to book or still working out their plans."
     ],
+    "screens": [
+      {
+        "name": "Hero — Stay Where It's Quiet",
+        "file": "aurelia-hotel_hero-stay-where-quiet_desktop.webp",
+        "desc": "The courtyard photograph introduces the hotel, with availability close at hand.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Pay 60% — Show QR",
+        "file": "aurelia-hotel_pay-60-percent-qr_desktop.webp",
+        "desc": "The deposit and arrival steps are explained before a guest makes a reservation.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Inside the Hotel",
+        "file": "aurelia-hotel_inside-the-hotel_desktop.webp",
+        "desc": "Room photographs let visitors look at the details of the accommodation.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "In Pictures Gallery",
+        "file": "aurelia-hotel_in-pictures_desktop.webp",
+        "desc": "The gallery brings together rooms and other areas of the hotel.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Current Offers",
+        "file": "aurelia-hotel_quiet-ways-offers_desktop.webp",
+        "desc": "Offers give guests options to consider when planning their dates.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "A Look Around",
+        "file": "aurelia-hotel_a-look-around_desktop.webp",
+        "desc": "A wider look around the property helps visitors picture their stay.",
+        "width": 2560,
+        "height": 1600
+      }
+    ],
+    "heroWidth": 2560,
+    "heroHeight": 1600
   },
   {
-    id: "idoko-valuation",
-    title: "Idoko C Idoko Consulting",
-    subtitle: "Estate Valuation & Real Estate Advisory Platform",
-    year: "2026",
-    tags: ["Next.js", "Paystack", "IFRS", "Tailwind", "Framer Motion", "Node.js"],
-    color: "#1d4ed8",
-    hero: "idoko-valuation_hero-landing-page_desktop.webp",
-    description: "A digital practice site for a registered firm of Estate Surveyors & Valuers in Enugu — the firm of Idoko Chinelo Ifeyinwa, Principal Valuer. The platform productizes a traditional real estate practice into an online request-to-report workflow: clients submit property details and documents, receive a tailored quotation by email, pay through Paystack with full audit trail, and receive a court-admissible report — all from a single dashboard. Seven service lines run through the site (Valuation for All Purposes, Property Management, Financial Reporting, Facility Management, Feasibility & Viability, Agency Services, Investment Consulting), each anchored to a real use case: sale, mortgage, insurance, taxation, probate, IFRS reporting, partnership and litigation. The visual identity is deliberately confident — serif display type, navy and electric-blue accents, white space measured in restraint — built to read as defensible practice, not a flashy startup.",
-    architecture: [
-      "Four-stage online practice workflow: Submit Request (property details + document upload) → Quotation Sent (tailored email with fixed scope and price) → Pay Securely (Paystack cards, bank transfer, USSD) → Report Delivered (site inspection complete, PDF uploaded and emailed), all tracked from one dashboard",
-      "Seven-service taxonomy mapped to real instruction types — Valuation (sale, mortgage, insurance, taxation, probate, financial reporting, partnership, litigation), Property Management, Financial Reporting (IFRS fair value), Facility Management, Feasibility & Viability, Agency, Investment Consulting — each its own routed sub-page",
-      "Six property-type pipeline rendered as a hover-revealed grid — Commercial Towers, Residential Duplexes, Estate Blocks, Office Buildings, Family Homes, Mixed-Use Developments — driving instruction segmentation before quotation",
-      "Paystack secured payment surface with on-screen badge ('Paystack Secured') and floating Mortgage status card ('Valuation in 5 days') — converting a heritage practice into a trust-forward online product",
-      "Court-admissible report compliance: outputs accepted by banks, courts, insurance firms and the Federal Inland Revenue Service — explicit in the Why-Choose-Us module, backed by signed PDFs delivered through the client dashboard",
-      "Client portal architecture with quotation history, payment receipts, audit trail, and signed report archive — the dashboard is the single source of truth for every instruction the firm has handled",
-      "Editorial typography system — serif display headlines ('Property valuation, done right.', 'Decades of practice. Standards you can trust.', 'Every kind of property — we've valued it.') paired with navy / electric-blue accents and disciplined whitespace, signalling professional gravity without austerity",
-      "WhatsApp concierge widget with four pre-set quick replies — 'Request a property valuation', 'Book a consultation with the principal', 'Property management enquiry', 'Send a quotation for my property' — capturing leads even off-hours",
-      "About / Meet the Valuer page anchors the brand to the Principal Valuer personally, with credentials, scope, and a single signature commitment line — 'accuracy that holds up before banks, courts, and regulators'",
+    "id": "idoko-valuation",
+    "title": "Idoko C Idoko Consulting",
+    "subtitle": "From a valuation request to a signed-off report.",
+    "year": "2026",
+    "tags": [
+      "Next.js",
+      "Paystack",
+      "IFRS",
+      "Tailwind",
+      "Framer Motion",
+      "Node.js"
     ],
-    screens: [
-      { name: "Hero — Property Valuation Done Right", file: "idoko-valuation_hero-landing-page_desktop.webp", desc: "Serif headline over Enugu commercial tower — Paystack Secured, Mortgage 5-day badge, Request Valuation & Book Consultation CTAs" },
-      { name: "Services Grid", file: "idoko-valuation_services-grid_desktop.webp", desc: "What We Do — Valuation for All Purposes, Property Management, Financial Reporting cards with editorial imagery" },
-      { name: "Property Types", file: "idoko-valuation_property-types_desktop.webp", desc: "Every kind of property — Commercial Towers, Residential Duplexes, Estate Blocks hover grid" },
-      { name: "How It Works", file: "idoko-valuation_how-it-works_desktop.webp", desc: "Four-step pipeline — Submit Request → Quotation Sent → Pay Securely (Paystack) → Report Delivered" },
-      { name: "Why Choose Us", file: "idoko-valuation_why-choose-us_desktop.webp", desc: "Decades of practice — Professional Practice, Court-Admissible Reports, Transparent Quotation, Secure Online Payments" },
-      { name: "Client Voices", file: "idoko-valuation_client-voices_desktop.webp", desc: "Trusted by private and corporate clients — Crestpoint Holdings, private probate, Lagos Finance Group IFRS testimonials" },
-      { name: "Meet the Valuer", file: "idoko-valuation_meet-the-valuer_desktop.webp", desc: "Principal Valuer Idoko Chinelo Ifeyinwa — credentials, scope, signature commitment to court and regulator-grade accuracy" },
-      { name: "Services List", file: "idoko-valuation_services-list_desktop.webp", desc: "What We Offer — seven service lines, one practice, one signature: Valuation, Property Mgmt, Financial Reporting, Facility Mgmt, Feasibility, Agency, Investment Advisory, Consultations" },
-      { name: "Office Location", file: "idoko-valuation_office-location_desktop.webp", desc: "Visit Us — No 75 Chime Avenue, New Heaven, Enugu, opp Mr Biggs bus stop, phone, email, Book a Consultation CTA" },
+    "color": "#1d4ed8",
+    "hero": "idoko-valuation_hero-landing-page_desktop.webp",
+    "description": "If you need a property valued in Enugu, what do you send the surveyor? How much will it cost? And where do you collect the report? I built the site around those questions.",
+    "architecture": [
+      "The service pages help visitors distinguish valuation, management and advisory work before choosing what to ask about.",
+      "The request process collects property information and documents together, giving the firm a starting point for preparing a quotation.",
+      "The client account brings quotations, payments and delivered reports into one place, so the client has somewhere to return to.",
+      "The principal’s introduction and office details make it clear who the practice is and how to reach it directly."
     ],
+    "screens": [
+      {
+        "name": "Hero — Property Valuation Done Right",
+        "file": "idoko-valuation_hero-landing-page_desktop.webp",
+        "desc": "Visitors can request a valuation or arrange a consultation from the opening page.",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "name": "Services Grid",
+        "file": "idoko-valuation_services-grid_desktop.webp",
+        "desc": "The main services are explained separately so clients can find the right kind of help.",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "name": "Property Types",
+        "file": "idoko-valuation_property-types_desktop.webp",
+        "desc": "Different property types show the range of instructions the practice handles.",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "name": "How It Works",
+        "file": "idoko-valuation_how-it-works_desktop.webp",
+        "desc": "The steps from sending a request to receiving a report are set out in order.",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "name": "Why Choose Us",
+        "file": "idoko-valuation_why-choose-us_desktop.webp",
+        "desc": "The practice explains how it approaches its work and handles client instructions.",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "name": "Client Voices",
+        "file": "idoko-valuation_client-voices_desktop.webp",
+        "desc": "Client feedback has its own place alongside the firm’s service information.",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "name": "Meet the Valuer",
+        "file": "idoko-valuation_meet-the-valuer_desktop.webp",
+        "desc": "The principal valuer’s introduction puts a person behind the practice.",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "name": "Services List",
+        "file": "idoko-valuation_services-list_desktop.webp",
+        "desc": "The full service list lets visitors explore more specific areas of advice.",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "name": "Office Location",
+        "file": "idoko-valuation_office-location_desktop.webp",
+        "desc": "Office and contact details help clients arrange a conversation or visit.",
+        "width": 1600,
+        "height": 1000
+      }
+    ],
+    "heroWidth": 1600,
+    "heroHeight": 1000
   },
   {
-    id: "lumina",
-    title: "Lumina",
-    subtitle: "Premium E-Commerce Platform",
-    year: "2026",
-    tags: ["Next.js", "MongoDB", "Stripe", "MERN", "Tailwind", "REST API"],
-    color: "#14b8a6",
-    hero: "lumina_hero-landing-page_desktop.webp",
-    description: "A luxury beauty & fashion e-commerce platform built on the MERN stack. Lumina serves 2,400+ products across 10 curated categories — Skincare, Beauty, Fragrances, Dresses, Bags, Jewellery, Shoes, Watches, Sunglasses, and Tops. Full Stripe payment integration with real checkout flow, dynamic pricing with discount badges, product ratings, multi-image galleries, SKU tracking, and a promo code system. The storefront features a cinematic full-bleed hero, editorial product grids with hover-to-cart interactions, and a 2-step checkout (Shipping → Payment) with order summary, tax calculation, and complimentary shipping over $75.",
-    architecture: [
-      "MERN stack: Next.js 14 frontend with SSR/ISR for SEO, Express.js REST API, MongoDB Atlas for product catalog and order management",
-      "Stripe Checkout integration — handles card payments, calculates tax ($0.85 on $9.99), applies shipping rules ($5.99 flat, free over $75), and processes promo codes server-side",
-      "Product schema: name, brand, category, price, compareAtPrice, discount percentage, rating (1-5), SKU (e.g. BEA-ESS-ESS-001), stock status, multi-image array with thumbnail gallery",
-      "Category system: 10 categories with dedicated landing pages, each pulling from MongoDB aggregation pipeline with sort/filter/pagination",
-      "Dynamic discount engine: compareAtPrice vs price auto-generates discount badges (-10%, -37%) and SAVE tags on product detail pages",
-      "Product detail page: full-width image with 5-image thumbnail strip, tabbed content (Details/Ingredients/Reviews), quantity selector, stock/shipping/returns info grid, Add to Bag with cart state management",
-      "Checkout flow: 2-step process — Step 1: Contact (email/phone) + Shipping Address (name, address, city, state, zip, country) → Step 2: Payment via Stripe Elements. Right sidebar shows live order summary with subtotal, shipping, tax, and total",
-      "Skincare editorial section: full-bleed lifestyle photography with split-layout copy — 'Skincare That Speaks for Itself' — driving category exploration",
-      "New Arrivals and Designer Fashion curated sections with 4-column product grids, hover-activated 'ADD TO BAG' overlays, and brand attribution (Bellissima, Velvet, La Maison, Calvin Klein)",
+    "id": "lumina",
+    "title": "Lumina",
+    "subtitle": "A closer look before you add it to the bag.",
+    "year": "2026",
+    "tags": [
+      "Next.js",
+      "MongoDB",
+      "Stripe",
+      "MERN",
+      "Tailwind",
+      "REST API"
     ],
-    screens: [
-      { name: "Hero Landing", file: "lumina_hero-landing-page_desktop.webp", desc: "Cinematic full-bleed hero — 'Beauty That Radiates' with 2,400+ products, 12K+ clients, 4.9 rating" },
-      { name: "Designer Fashion", file: "lumina_designer-fashion_desktop.webp", desc: "Curated fashion grid — gowns, leather skirts, slippers, heel shoes with discount badges and ratings" },
-      { name: "Categories", file: "lumina_categories-grid_desktop.webp", desc: "10-category grid — Skincare, Beauty, Fragrances, Dresses, Bags, Jewellery, Shoes, Watches, Sunglasses, Tops" },
-      { name: "Skincare Editorial", file: "lumina_skincare-section_desktop.webp", desc: "Split-layout editorial — Nécessaire body lotion hero with 'Skincare That Speaks for Itself' copy" },
-      { name: "New Arrivals", file: "lumina_new-arrivals_desktop.webp", desc: "Latest products — Matte Ampoule, Sunscreen SPF50, Rose Cleanser, Crystal Night Cream with pricing" },
-      { name: "Product Detail", file: "lumina_product-detail_desktop.webp", desc: "Essence Mascara $9.99 — 5-image gallery, Details/Ingredients/Reviews tabs, Add to Bag, stock info" },
-      { name: "Checkout", file: "lumina_checkout-flow_desktop.webp", desc: "2-step checkout — Contact + Shipping Address → Payment, order summary with tax and total ($16.83)" },
+    "color": "#14b8a6",
+    "hero": "lumina_hero-landing-page_desktop.webp",
+    "description": "I’m building Lumina for people who like to look around before they buy. They might come in for a beauty product, browse the fashion pages and come back to the first item before checking out.",
+    "architecture": [
+      "Categories separate skincare, fragrance, clothing and accessories so visitors can start with the part of the shop that interests them.",
+      "Featured products and new arrivals let the homepage introduce the range without displaying everything at once.",
+      "Product pages bring additional photographs and product information together, helping customers make a choice before checkout.",
+      "The order summary stays part of checkout so customers can see what they are buying and review the total."
     ],
+    "screens": [
+      {
+        "name": "Hero Landing",
+        "file": "lumina_hero-landing-page_desktop.webp",
+        "desc": "Featured imagery introduces the store and gives shoppers a starting point.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Designer Fashion",
+        "file": "lumina_designer-fashion_desktop.webp",
+        "desc": "Fashion pieces are shown with prices so customers can compare the items they like.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Categories",
+        "file": "lumina_categories-grid_desktop.webp",
+        "desc": "Categories help shoppers find the part of the store they came for.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Skincare Editorial",
+        "file": "lumina_skincare-section_desktop.webp",
+        "desc": "A featured skincare section gives selected products more room and explanation.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "New Arrivals",
+        "file": "lumina_new-arrivals_desktop.webp",
+        "desc": "New arrivals make it easy to see what has recently been added.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Product Detail",
+        "file": "lumina_product-detail_desktop.webp",
+        "desc": "More photographs and product details help customers decide before adding an item to their bag.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Checkout",
+        "file": "lumina_checkout-flow_desktop.webp",
+        "desc": "Customers can check their items and total while entering delivery and payment information.",
+        "width": 2560,
+        "height": 1600
+      }
+    ],
+    "heroWidth": 2560,
+    "heroHeight": 1600
   },
   {
-    id: "aurora-nft",
-    title: "AuroraNFT",
-    subtitle: "On-Chain NFT Marketplace",
-    year: "2025",
-    tags: ["Solidity", "Alchemy", "Next.js", "Ethers.js", "Base Chain"],
-    color: "#06b6d4",
-    hero: "aurora-nft_hero-landing-page_desktop.webp",
-    description: "A production NFT marketplace deployed on Ethereum and Base networks with a full smart contract backend. The platform enables collectors to mint custom NFTs via a 3-step on-chain flow (Upload Art → Add Details → Review & Mint), browse curated collections on the Explore marketplace with chain-specific filtering (Ethereum/Base), and manage their digital identity through a wallet-secured Collector Vault with portfolio performance tracking, weekly P&L charts, and market signal indicators. The minting contract (0x50dd...da75) has processed 13+ mints with a 0.125 ETH mint fee, and the marketplace enforces 20% creator royalties on every secondary sale via EIP-2981.",
-    architecture: [
-      "ERC-721A smart contract with batch mint optimization — ~60% gas reduction vs standard ERC-721 via lazy ownership updates",
-      "createNft(metadataURI) deploys metadata to IPFS via Pinata, then mints with on-chain pointer on Base network",
-      "Marketplace uses commit-reveal auction pattern to prevent front-running on high-value listings",
-      "20% creator royalty enforced at contract level via EIP-2981 — paid on every secondary sale, not just frontend enforced",
-      "Alchemy Enhanced APIs power the indexer — webhooks on Transfer/Approval events for real-time database sync",
-      "Collector vault implements EIP-4337 account abstraction for gasless UX — new users can mint without holding ETH",
-      "Portfolio performance chart computes weekly P&L by fetching historical floor prices from Reservoir API and comparing against acquisition cost, with Bullish/Bearish market signal indicators",
+    "id": "aurora-nft",
+    "title": "AuroraNFT",
+    "subtitle": "The artist’s side of an NFT marketplace.",
+    "year": "2025",
+    "tags": [
+      "Solidity",
+      "Alchemy",
+      "Next.js",
+      "Ethers.js",
+      "Base Chain"
     ],
-    screens: [
-      { name: "Hero Landing", file: "aurora-nft_hero-landing-page_desktop.webp", desc: "Marketplace entry with NFT card carousel — Dark Matter Bloom #1007 at 2.132 ETH" },
-      { name: "Featured Collections", file: "aurora-nft_featured-collections_desktop.webp", desc: "Curated picks — Milady, Wrapped CryptoPunks, hand-picked from top collections" },
-      { name: "Explore Marketplace", file: "aurora-nft_marketplace-explore_desktop.webp", desc: "Full browse with All/Trending/Recently Added tabs and Ethereum chain badges" },
-      { name: "Mint & Review", file: "aurora-nft_mint-review-nft_desktop.webp", desc: "3-step minting — Upload Art → Add Details → Review & Mint with metadata preview" },
-      { name: "Wallet Connect", file: "aurora-nft_mint-wallet-connect_desktop.webp", desc: "Gas estimation — contract 0x50dd, function createNft, 0.125 ETH fee, Base network" },
-      { name: "Collector Vault", file: "aurora-nft_profile-collector-vault_desktop.webp", desc: "Wallet-secured identity — @blaise handle, 0xfa3b...6873 connected, verified collector" },
-      { name: "Portfolio Chart", file: "aurora-nft_profile-portfolio-performance_desktop.webp", desc: "20.94 ETH portfolio, weekly P&L chart, Bullish signal, New collector rank" },
-      { name: "NFT Collection", file: "aurora-nft_profile-nft-collection_desktop.webp", desc: "Owned NFTs — Base and Ethereum chain badges, Owned verification status" },
-      { name: "Minted Works", file: "aurora-nft_profile-nft-minted_desktop.webp", desc: "User-created NFTs with Created status badges — minted artworks gallery" },
+    "color": "#06b6d4",
+    "hero": "aurora-nft_hero-landing-page_desktop.webp",
+    "description": "As an artist, I want to see how my work will appear in a collection before I publish it. I gave that last look a screen of its own in Aurora, before the wallet confirmation.",
+    "architecture": [
+      "Featured collections provide a starting point for someone who wants to look around before searching for a particular piece.",
+      "The creation form separates uploading, describing and reviewing the artwork, giving the creator a chance to check it before the final action.",
+      "The wallet step appears alongside the transaction information, where visitors need it to continue.",
+      "The collector area keeps owned pieces and created work in separate views, making it easier to find either."
     ],
+    "screens": [
+      {
+        "name": "Hero Landing",
+        "file": "aurora-nft_hero-landing-page_desktop.webp",
+        "desc": "The opening introduces the marketplace through the artwork available to browse.",
+        "width": 2048,
+        "height": 1200
+      },
+      {
+        "name": "Featured Collections",
+        "file": "aurora-nft_featured-collections_desktop.webp",
+        "desc": "Featured collections give visitors a few places to start looking.",
+        "width": 2048,
+        "height": 1200
+      },
+      {
+        "name": "Explore Marketplace",
+        "file": "aurora-nft_marketplace-explore_desktop.webp",
+        "desc": "Explore brings more artwork together with options to narrow the selection.",
+        "width": 2048,
+        "height": 1200
+      },
+      {
+        "name": "Mint & Review",
+        "file": "aurora-nft_mint-review-nft_desktop.webp",
+        "desc": "Creators can review the artwork and its details before publishing it.",
+        "width": 2048,
+        "height": 1200
+      },
+      {
+        "name": "Wallet Connect",
+        "file": "aurora-nft_mint-wallet-connect_desktop.webp",
+        "desc": "Wallet connection and transaction details sit together at the minting step.",
+        "width": 2048,
+        "height": 1200
+      },
+      {
+        "name": "Collector Vault",
+        "file": "aurora-nft_profile-collector-vault_desktop.webp",
+        "desc": "The collector profile provides a home for the connected account.",
+        "width": 2048,
+        "height": 1200
+      },
+      {
+        "name": "Portfolio Chart",
+        "file": "aurora-nft_profile-portfolio-performance_desktop.webp",
+        "desc": "The account overview brings collection information into one view.",
+        "width": 2048,
+        "height": 1200
+      },
+      {
+        "name": "NFT Collection",
+        "file": "aurora-nft_profile-nft-collection_desktop.webp",
+        "desc": "Owned pieces have their own gallery in the collector account.",
+        "width": 2048,
+        "height": 1200
+      },
+      {
+        "name": "Minted Works",
+        "file": "aurora-nft_profile-nft-minted_desktop.webp",
+        "desc": "Created work is shown separately from pieces the collector has acquired.",
+        "width": 2048,
+        "height": 1200
+      }
+    ],
+    "heroWidth": 2048,
+    "heroHeight": 1200
   },
   {
-    id: "horizon-finance",
-    title: "Horizon Finance",
-    subtitle: "Digital Banking & Payments",
-    year: "2025",
-    tags: ["Next.js", "Node.js", "PostgreSQL", "Plaid", "Stripe", "Crypto"],
-    color: "#2dd4bf",
-    hero: "horizon-finance_dashboard-overview_desktop.webp",
-    description: "A full-service digital banking dashboard managing $9,480 in combined assets across Checking ($30), Savings ($9,450 at 4.5% APY), and Cryptocurrency accounts. The platform supports 8 payment rails — Wire Transfer (Domestic ABA/International SWIFT), USA Transfer (ACH), Cryptocurrency (on-chain), PayPal, Wise (cross-border), Zelle (bank-to-bank), Venmo, and Revolut — with real-time transaction notifications, 30-day net flow analytics (sent/received/net across all rails), YTD summaries, and monthly spending categorization. The transfer engine processes wire transfers with $18 flat fee, calculates total debit in real-time, and generates downloadable receipts with reference IDs (e.g. US-3B9DEA).",
-    architecture: [
-      "Column Banking-as-a-Service API for ACH/Wire rails — domestic ABA 9-digit routing and international SWIFT with beneficiary bank validation",
-      "Fireblocks MPC wallet infrastructure — private keys split across 3 parties via multi-party computation, never reconstructed on any single device",
-      "Plaid Link token flow for external account aggregation and identity verification — connects external bank accounts for transfers",
-      "Real-time notification system via WebSocket channels with exponential backoff reconnection — instant push on transfer_posted, transfer_completed, and failed events",
-      "30-day net flow analytics engine aggregates sent/received/net across all 8 rails with YTD summaries and monthly spending categorization",
-      "Multi-currency support with live FX rates from Open Exchange Rates API — $18 flat fee domestic wire, dynamic pricing for international transfers",
-      "All PII encrypted at rest with AES-256-GCM, transit encryption via TLS 1.3, and HSM-backed key management for card and account data",
+    "id": "horizon-finance",
+    "title": "Horizon Finance",
+    "subtitle": "What should you see before you confirm a transfer?",
+    "year": "2025",
+    "tags": [
+      "Next.js",
+      "Node.js",
+      "PostgreSQL",
+      "Plaid",
+      "Stripe",
+      "Crypto"
     ],
-    screens: [
-      { name: "Dashboard", file: "horizon-finance_dashboard-overview_desktop.webp", desc: "Welcome back — $9,480 total assets, Checking/Savings/Crypto cards, Transfer/Add money/Insights actions" },
-      { name: "Dashboard Tablet", file: "horizon-finance_dashboard-overview_tablet.webp", desc: "Responsive tablet — full overview with spending & income, quick actions grid" },
-      { name: "Dashboard Mobile", file: "horizon-finance_dashboard-overview_mobile.webp", desc: "Mobile-first — scrollable account cards with Checking $30, Savings $9,450" },
-      { name: "Transactions", file: "horizon-finance_transactions-panel_desktop.webp", desc: "30-day ledger — Drake Graham Wire -$318, Nostalgia rollout -$218, date-grouped" },
-      { name: "Transactions Tablet", file: "horizon-finance_transactions-panel_tablet.webp", desc: "Full history — Wire, PayPal (-$25), Crypto (-0.010456 BTC ≈ $1,000), all rails" },
-      { name: "Notifications", file: "horizon-finance_notifications-panel_desktop.webp", desc: "Real-time — Sent $318 to Drake Graham, Transfer Completed, reference US-3B9DEA" },
-      { name: "Transfer Methods", file: "horizon-finance_transfer-method-select_mobile.webp", desc: "8 rails — Wire, USA Transfer, Crypto, PayPal, Wise, Zelle, Venmo, Revolut" },
-      { name: "Wire Transfer", file: "horizon-finance_wire-transfer-form_desktop.webp", desc: "Full form — Savings $9,450, Domestic US, USD, beneficiary, routing ABA, bank address" },
-      { name: "Wire Mobile", file: "horizon-finance_wire-transfer-form_mobile.webp", desc: "Mobile wire — Savings account, Domestic US, $18 bank fee, beneficiary details" },
-      { name: "Transfer Success", file: "horizon-finance_transfer-success_desktop.webp", desc: "Confirmed — $318 sent to Drake Graham, Checking, Ref US-3B9DEA, $0 fees, download receipt" },
-      { name: "Success Mobile", file: "horizon-finance_transfer-success_mobile.webp", desc: "Mobile success — amount, recipient, account, rail, fees, download receipt button" },
+    "color": "#2dd4bf",
+    "hero": "horizon-finance_dashboard-overview_desktop.webp",
+    "description": "I built Horizon to try out a fintech idea. If you’re about to send money, can you check the recipient, amount and account at a glance? And afterwards, can you find the receipt?",
+    "architecture": [
+      "The overview keeps balances and common actions close together, so checking an account does not require opening several pages.",
+      "Transaction history and notifications serve different purposes: one is a record to look through, the other points out recent changes.",
+      "Transfer forms group the recipient and payment details into a sequence that can be checked before moving on.",
+      "Confirmation screens show the completed action and offer a receipt, giving the user a clear place to finish."
     ],
+    "screens": [
+      {
+        "name": "Dashboard",
+        "file": "horizon-finance_dashboard-overview_desktop.webp",
+        "desc": "Account balances and common actions are brought together on the overview.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Dashboard Tablet",
+        "file": "horizon-finance_dashboard-overview_tablet.webp",
+        "desc": "The tablet layout keeps the overview and account actions within reach.",
+        "width": 1640,
+        "height": 2360
+      },
+      {
+        "name": "Dashboard Mobile",
+        "file": "horizon-finance_dashboard-overview_mobile.webp",
+        "desc": "Account cards are arranged for browsing on a smaller screen.",
+        "width": 828,
+        "height": 1792
+      },
+      {
+        "name": "Transactions",
+        "file": "horizon-finance_transactions-panel_desktop.webp",
+        "desc": "The transaction list gives users a record of account activity.",
+        "width": 2048,
+        "height": 1200
+      },
+      {
+        "name": "Transactions Tablet",
+        "file": "horizon-finance_transactions-panel_tablet.webp",
+        "desc": "Payment history can also be reviewed in the tablet layout.",
+        "width": 1640,
+        "height": 2360
+      },
+      {
+        "name": "Notifications",
+        "file": "horizon-finance_notifications-panel_desktop.webp",
+        "desc": "Notifications draw attention to recent activity and payment updates.",
+        "width": 2048,
+        "height": 1200
+      },
+      {
+        "name": "Transfer Methods",
+        "file": "horizon-finance_transfer-method-select_mobile.webp",
+        "desc": "Users choose a transfer method before entering the payment details.",
+        "width": 1290,
+        "height": 2796
+      },
+      {
+        "name": "Wire Transfer",
+        "file": "horizon-finance_wire-transfer-form_desktop.webp",
+        "desc": "Recipient and bank information are grouped into a transfer form.",
+        "width": 2048,
+        "height": 1200
+      },
+      {
+        "name": "Wire Mobile",
+        "file": "horizon-finance_wire-transfer-form_mobile.webp",
+        "desc": "The same transfer information is arranged vertically for phone users.",
+        "width": 1290,
+        "height": 2796
+      },
+      {
+        "name": "Transfer Success",
+        "file": "horizon-finance_transfer-success_desktop.webp",
+        "desc": "The confirmation screen summarises the transfer and offers a receipt.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Success Mobile",
+        "file": "horizon-finance_transfer-success_mobile.webp",
+        "desc": "On phones, the confirmation keeps the key details and receipt together.",
+        "width": 1290,
+        "height": 2796
+      }
+    ],
+    "heroWidth": 2560,
+    "heroHeight": 1600
   },
   {
-    id: "novatrade",
-    title: "NovaTrade",
-    subtitle: "Multi-Asset Trading Terminal",
-    year: "2026",
-    tags: ["React", "TradingView", "WebSocket", "Node.js", "WalletConnect"],
-    color: "#eab308",
-    hero: "novatrade_crypto-trading-btc_desktop.webp",
-    description: "A multi-asset trading platform with $50,000.49 in managed balance across three asset classes: Cryptocurrency (BTC at $72,980, BNB at $607.14, ETH), Forex (EUR/USD with x100 leverage margin trading at 1.17300), and US Equities (AAPL $260.43, NVDA $188.64, TSLA $348.64, MSFT $370.82, GOOGL $317.28, AMZN $238.42, NFLX $103.05). Features TradingView Advanced Charts with 1m/5m/15m/1h/4h/1D timeframes in candlestick and line modes, a portfolio manager tracking $791.545 in holdings with unrealized P&L (-$8.46), Shield Mode for price-lock protection via Chainlink oracles, automated DCA/grid trading bots (23 total trades, 34.8% win rate, +$44,197.41 total P&L), and WalletConnect integration with address 0xfA3B...6873 on Ethereum & Sepolia.",
-    architecture: [
-      "Price feeds aggregate from Binance, Coinbase, and Alpha Vantage via WebSocket multiplexing — single connection manager handles reconnection and message routing across all streams",
-      "TradingView Advanced Charts integration — 1m/5m/15m/1h/4h/1D timeframes, candlestick and line chart modes with custom indicators and pair selection (EUR/USD, BTC, NFLX)",
-      "Margin trading engine: x100 leverage, calculates notional exposure ($5,000 from $50 margin at 1.17300), liquidation price, and maintenance margin in real-time with stop loss/take profit",
-      "Shield Mode uses Chainlink price oracles to lock portfolio valuations — freeze displayed value while live prices continue moving, useful for volatile markets",
-      "Portfolio tracker: BTC 0.004371 coins ($319.01, +6.34%), BNB 0.778295 coins ($472.53, -5.49%), total equity $50,792, allocation donut chart (98.4% Cash, 1.6% Crypto)",
-      "Trading bots: configurable DCA and grid strategies with backtesting — 23 trades, 34.8% win rate, 8W/6L, +$44,197.41 total P&L, with deposit/withdrawal/trade/tier activity log",
-      "Wallet deposit system: Direct USDT (TRC20 — Fastest), USDT/USDC on ERC20, and direct crypto deposits. Elite tier account with $50,000.494 available balance",
-      "WalletConnect integration — connected address 0xfA3B...6873, non-custodial (you always control your keys), multi-chain Ethereum & Sepolia, industry-standard encryption",
+    "id": "novatrade",
+    "title": "NovaTrade",
+    "subtitle": "From a watchlist to an order ticket.",
+    "year": "2026",
+    "tags": [
+      "React",
+      "TradingView",
+      "WebSocket",
+      "Node.js",
+      "WalletConnect"
     ],
-    screens: [
-      { name: "Crypto Trading", file: "novatrade_crypto-trading-btc_desktop.webp", desc: "BTC $72,980 chart, Buy $100 panel, portfolio — $791.545 value, BTC +6.34%, BNB -5.49%" },
-      { name: "Forex Terminal", file: "novatrade_forex-trading-chart_desktop.webp", desc: "EUR/USD 1.17300, 5m candlestick, x100 leverage, $50 margin = $5,000 notional" },
-      { name: "Portfolio", file: "novatrade_portfolio-holdings_desktop.webp", desc: "Total equity $50,792, BTC/BNB holdings table, allocation donut, Shield Mode toggle" },
-      { name: "Wallet & Deposit", file: "novatrade_wallet-deposit_desktop.webp", desc: "$50,000.494 balance, Elite tier, USDT TRC20/ERC20 deposit, support chat" },
-      { name: "Activity History", file: "novatrade_activity-history_desktop.webp", desc: "23 trades, +$44,197 P&L, 34.8% win rate, withdrawal/deposit/trade log with filters" },
-      { name: "Connect Wallet", file: "novatrade_connect-wallet_desktop.webp", desc: "Wallet Connected — 0xfA3B...6873, non-custodial, secure, multi-chain, instant signing" },
-      { name: "Mobile Dashboard", file: "novatrade_dashboard-overview_mobile.webp", desc: "$50,000.49 balance, 0 active bots, wallet connected, verified, recent activity" },
-      { name: "Mobile Crypto", file: "novatrade_crypto-chart-portfolio_mobile.webp", desc: "BTC $72,991 (+0.83%), chart, portfolio $809.49, +9.49 P&L, BTC/BNB holdings" },
-      { name: "Stock Chart", file: "novatrade_stock-chart-nflx_mobile.webp", desc: "NFLX $103.05 (+0.94%), 15m candlestick with price line at $103.06" },
-      { name: "Watchlist", file: "novatrade_stock-watchlist_mobile.webp", desc: "Watchlist — AAPL -0.00%, NVDA +2.59%, TSLA +0.84%, MSFT -0.58%, plus META, CRM, AMD" },
-      { name: "Mobile Forex", file: "novatrade_forex-trading-chart_mobile.webp", desc: "EUR/USD 1.17300, 5m candlestick, New Order — Buy/Sell, $50 margin, x100 leverage" },
+    "color": "#eab308",
+    "hero": "novatrade_crypto-trading-btc_desktop.webp",
+    "description": "I built NovaTrade to show how I’d design a trading website around a live broker. I wanted someone watching a price to be able to open an order ticket without losing sight of the market.",
+    "architecture": [
+      "The trading pages keep the chart and order controls together, making the relationship between the market view and the next action clear.",
+      "The holdings view separates what a person owns from the market they are currently browsing.",
+      "Wallet and activity pages give account information its own place, including deposit routes and a record of activity.",
+      "Phone screens reorganise the same information into a vertical layout, with watchlists helping users return to individual stocks."
     ],
+    "screens": [
+      {
+        "name": "Crypto Trading",
+        "file": "novatrade_crypto-trading-btc_desktop.webp",
+        "desc": "The market chart sits alongside order controls and a summary of holdings.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Forex Terminal",
+        "file": "novatrade_forex-trading-chart_desktop.webp",
+        "desc": "The forex view gives the chart and order details their own areas.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Portfolio",
+        "file": "novatrade_portfolio-holdings_desktop.webp",
+        "desc": "Holdings and allocation are grouped in a separate portfolio view.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Wallet & Deposit",
+        "file": "novatrade_wallet-deposit_desktop.webp",
+        "desc": "Wallet information and deposit options are kept together.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Activity History",
+        "file": "novatrade_activity-history_desktop.webp",
+        "desc": "The activity page provides a record of deposits, withdrawals and trades.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Connect Wallet",
+        "file": "novatrade_connect-wallet_desktop.webp",
+        "desc": "The wallet connection screen shows the account being connected.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Mobile Dashboard",
+        "file": "novatrade_dashboard-overview_mobile.webp",
+        "desc": "The phone overview puts account information ahead of the more detailed screens.",
+        "width": 828,
+        "height": 1792
+      },
+      {
+        "name": "Mobile Crypto",
+        "file": "novatrade_crypto-chart-portfolio_mobile.webp",
+        "desc": "Chart information and holdings are stacked for a narrower screen.",
+        "width": 828,
+        "height": 1792
+      },
+      {
+        "name": "Stock Chart",
+        "file": "novatrade_stock-chart-nflx_mobile.webp",
+        "desc": "The stock chart gives an individual market its own view on a phone.",
+        "width": 828,
+        "height": 1792
+      },
+      {
+        "name": "Watchlist",
+        "file": "novatrade_stock-watchlist_mobile.webp",
+        "desc": "A watchlist makes followed stocks easier to return to.",
+        "width": 828,
+        "height": 1792
+      },
+      {
+        "name": "Mobile Forex",
+        "file": "novatrade_forex-trading-chart_mobile.webp",
+        "desc": "The phone forex screen brings the chart and order controls into a vertical layout.",
+        "width": 828,
+        "height": 1792
+      }
+    ],
+    "heroWidth": 2560,
+    "heroHeight": 1600
   },
   {
-    id: "evermore-hospital",
-    title: "Evermore Hospitals",
-    subtitle: "Healthcare Management System",
-    year: "2025",
-    tags: ["Next.js", "Node.js", "MongoDB", "Stripe", "REST API"],
-    color: "#3b82f6",
-    hero: "evermore-hospital_hero-landing-page_desktop.webp",
-    description: "A comprehensive hospital management platform serving 40+ specialty clinics across Cardiology, Dermatology, Orthopedics, Pediatrics, OB/GYN, and Diagnostics with 24/7 patient support and same-day visits. The system digitizes the entire patient journey — from a symptom-based care level finder that routes 200+ symptoms to the optimal care pathway (Express for same-day walk-ins with 12-18 min wait, Primary for Mon-Fri scheduled visits, or Specialty for appointment-based consultations), through a multi-department appointment booking engine with 50 slots per clinician and payment integration, to a full patient portal with Hospital Records (Labs, Imaging, Visit Notes, Prescriptions, Documents on HL7 FHIR R4) and a CareFlex credit system providing a £5,000 pay-later facility with 30-day settlement terms, credit scoring, and overdue invoice management.",
-    architecture: [
-      "Care routing algorithm: weighted decision tree mapping 200+ symptoms → Express (same-day, walk-in, 12-18 min typical wait), Primary (Mon-Fri scheduled), or Specialty (appointment-based consultations)",
-      "Appointment engine: 6 departments (Cardiology, Dermatology, Orthopedics, Pediatrics, OB/GYN, Diagnostics), 50 slots per clinician with conflict detection, time slot selection with facility picker (e.g. Evermore Central)",
-      "CareFlex credit system: £5,000 pay-later facility with 30-day settlement, credit scoring based on payment history, automatic overdue notifications, balance tracking (£120 overdue → repayment prompt), limit management (£4,880 available of £5,000)",
-      "Patient portal tabbed interface: Dashboard (Patient ID EVR-57808528, blood group, allergies, CareFlex balance, next appointment) → Appointments (booking + confirmed list) → Hospital Records → Billing & CareFlex",
-      "Hospital Records on HL7 FHIR R4 standard — Labs (0), Imaging (0), Visit Notes (0), Prescriptions (0), Documents (0) structured as FHIR resources for EMR interoperability, searchable with filter tabs",
-      "Booking modal: 2-panel flow — Left: Department (Cardiology) → Clinician (Dr. A. Sol) → Facility (Evermore Central) → Time (11 Apr 2026 • 09:00, Slot 1 of 50). Right: Payment — estimated £120, pay from linked account or CareFlex credit",
-      "Express Care video visits via WebRTC with HIPAA-compliant encryption — book slot or start video visit, same-day availability with typical 12-18 min wait times",
+    "id": "evermore-hospital",
+    "title": "Evermore Hospitals",
+    "subtitle": "Where do I go, and who do I need to see?",
+    "year": "2025",
+    "tags": [
+      "Next.js",
+      "Node.js",
+      "MongoDB",
+      "Stripe",
+      "REST API"
     ],
-    screens: [
-      { name: "Landing Page", file: "evermore-hospital_hero-landing-page_desktop.webp", desc: "Specialists, diagnostics, clear next steps — same-day visits Daily, 40+ specialty clinics, 24/7 support" },
-      { name: "Care Finder", file: "evermore-hospital_care-level-finder_desktop.webp", desc: "Symptom search (Fever, Chest pain, Skin rash, Migraine) → Express/Primary/Specialty routing with location" },
-      { name: "Departments", file: "evermore-hospital_specialty-departments_desktop.webp", desc: "Cardiology, Dermatology, Orthopedics, Pediatrics with book online, clear instructions, follow-up tags" },
-      { name: "Patient Portal", file: "evermore-hospital_patient-portal-overview_desktop.webp", desc: "This month £18,500, next appointment Mon 10:30 AM Dr. S. Harper, Hospital ID EM-2049-1182" },
-      { name: "Dashboard", file: "evermore-hospital_patient-dashboard_desktop.webp", desc: "Patient ID EVR-57808528, blood group Not set, allergies None, CareFlex £880, next: 18 Jan Cardiology" },
-      { name: "Booking Modal", file: "evermore-hospital_appointment-booking-modal_desktop.webp", desc: "Cardiology → Dr. A. Sol → Evermore Central → 11 Apr 2026 09:00, £120 estimated, pay & book" },
-      { name: "Records", file: "evermore-hospital_hospital-records-tab_tablet.webp", desc: "Hospital Records — All, Labs (0), Imaging (0), Visit Notes (0), Prescriptions (0), Documents (0), search" },
-      { name: "Billing", file: "evermore-hospital_billing-careflex_tablet.webp", desc: "Invoice INV-N544 overdue £120, CareFlex balance £120/£5,000, repayment system, invoice history" },
+    "color": "#3b82f6",
+    "hero": "evermore-hospital_hero-landing-page_desktop.webp",
+    "description": "You can know you need an appointment without knowing the name of the department. That’s the problem I wanted Evermore’s care finder to address.",
+    "architecture": [
+      "Department pages explain the areas of care and provide a route to booking, rather than leaving visitors to work out where to go next.",
+      "Appointment screens group the service, clinician, location and time so patients can review the visit they are arranging.",
+      "The patient account puts upcoming appointments and personal information near the front, where returning users can find them.",
+      "Records and billing have separate views, helping patients look for a document or an invoice without searching through everything else."
     ],
+    "screens": [
+      {
+        "name": "Landing Page",
+        "file": "evermore-hospital_hero-landing-page_desktop.webp",
+        "desc": "The opening introduces the hospital’s services and ways to arrange care.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Care Finder",
+        "file": "evermore-hospital_care-level-finder_desktop.webp",
+        "desc": "A care finder gives visitors a starting point for exploring the available services.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Departments",
+        "file": "evermore-hospital_specialty-departments_desktop.webp",
+        "desc": "Department information helps patients choose where to enquire or book.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Patient Portal",
+        "file": "evermore-hospital_patient-portal-overview_desktop.webp",
+        "desc": "The patient portal brings upcoming visits and account information together.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Dashboard",
+        "file": "evermore-hospital_patient-dashboard_desktop.webp",
+        "desc": "The dashboard gives returning patients a place to check their details and appointments.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Booking Modal",
+        "file": "evermore-hospital_appointment-booking-modal_desktop.webp",
+        "desc": "Patients can review the clinician, location and appointment time before booking.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Records",
+        "file": "evermore-hospital_hospital-records-tab_tablet.webp",
+        "desc": "Records are grouped by type to make a particular document easier to find.",
+        "width": 2048,
+        "height": 1200
+      },
+      {
+        "name": "Billing",
+        "file": "evermore-hospital_billing-careflex_tablet.webp",
+        "desc": "Invoices and payment information have their own area in the patient account.",
+        "width": 2048,
+        "height": 1200
+      }
+    ],
+    "heroWidth": 2560,
+    "heroHeight": 1600
   },
   {
-    id: "globaledge",
-    title: "GlobalEdge Shipping",
-    subtitle: "International Logistics Platform",
-    year: "2025",
-    tags: ["Next.js", "Leaflet.js", "Node.js", "PostgreSQL", "REST API"],
-    color: "#dc2626",
-    hero: "globaledge_hero-landing-page_desktop.webp",
-    description: "An international logistics platform covering 220+ shipping lanes with live tracking on every scan and 24/7 support. Supports Parcel (door-to-door) and Freight (air/sea/road cargo) services across Standard, Express, and Priority tiers. The 3-step booking flow (Quote → Photos → Checkout) generates instant quotes with transparent pricing — no card required for estimates. Live shipment tracking uses Leaflet.js maps rendering great-circle routes (e.g. Lagos, Nigeria → Heathrow Hub, GB → London, GB) with a 5-stage status pipeline (Label Created → Picked Up → In Transit → Out for Delivery → Delivered), ETA estimation (1-2 days), and actions for Copy link, Share, Download PDF, and Contact support. Multi-language support via Google Translate API adapts the platform to the user's browser language.",
-    architecture: [
-      "Rate engine: volumetric weight pricing (L×W×H ÷ 5000) across 15 carrier APIs with real-time margin optimization — compares DHL, FedEx, UPS-equivalent rates and selects optimal carrier per lane",
-      "3-step booking flow: Step 1 Quote (Service: Parcel/Freight, Speed: Standard/Express/Priority, Route: Brussels Belgium → London UK, Shipper/Receiver contacts, package dimensions) → Step 2 Photos (optional goods images for insurance) → Step 3 Checkout (payment + label generation)",
-      "Webhook-driven event sourcing — each scan creates an immutable event (CREATED → IN_TRANSIT → DELIVERED) that updates the shipment finite state machine. Tracking ID GE-9VSHNX2P shows real scan history with timestamps",
-      "Leaflet.js maps render great-circle routes between origin (Lagos, NG) and destination (London, GB) with current position at Heathrow Hub, GB — animated markers with real-time ETA (1-2 days)",
-      "Tracking page: Copy link, Share, Download PDF, Contact support actions + email subscription for status notifications — 'Get updates' with subscriber consent checkbox",
-      "Google Translate API for multi-language support — entire platform adapts to user's browser language preference for global accessibility",
-      "Optimistic UI with background Puppeteer PDF label generation — user sees booking confirmation instantly while label renders server-side, then becomes available for download",
-      "Registration: full shipping profile — name, account type (Individual/Business), email, phone, complete address (line 1, line 2, city Brussels, state/region, postal code, country) for streamlined future bookings",
+    "id": "globaledge",
+    "title": "GlobalEdge Shipping",
+    "subtitle": "Where’s my parcel?",
+    "year": "2025",
+    "tags": [
+      "Next.js",
+      "Leaflet.js",
+      "Node.js",
+      "PostgreSQL",
+      "REST API"
     ],
-    screens: [
-      { name: "Landing Page", file: "globaledge_hero-landing-page_desktop.webp", desc: "Ship anywhere. Track everything. — tracking ID search, 220+ lanes, 24/7 support, live tracking every scan" },
-      { name: "Create Shipment", file: "globaledge_create-shipment_desktop.webp", desc: "3-step booking — Parcel/Freight, Express selected, Brussels → London, shipper/receiver contacts" },
-      { name: "Live Tracking", file: "globaledge_shipment-tracking-full_desktop.webp", desc: "GE-9VSHNX2P — In Transit, 1-2 days ETA, timeline, Leaflet map Lagos→London, shipment summary 2.5kg" },
-      { name: "Tracking Map", file: "globaledge_shipment-tracking-map_desktop.webp", desc: "Wider Leaflet map view — great-circle route, origin Lagos NG, current Heathrow Hub GB, destination London GB" },
-      { name: "Registration", file: "globaledge_registration-form_desktop.webp", desc: "Create account — name, Individual/Business type, email, phone, full address with city/region/postal/country" },
-      { name: "Mobile Booking", file: "globaledge_create-shipment_mobile.webp", desc: "Mobile shipment creation — quote form, Parcel/Freight/Quote tabs, Express parcel selected" },
-      { name: "Mobile Tracking", file: "globaledge_shipment-tracking_mobile.webp", desc: "Mobile tracking — GE-9VSHNX2P, In Transit, 5-stage pipeline, scan history with timestamps" },
+    "color": "#dc2626",
+    "hero": "globaledge_hero-landing-page_desktop.webp",
+    "description": "The person sending a parcel needs a quote and a way to book it. The person waiting for it usually needs just one thing: a tracking update. I gave those two tasks separate starting points.",
+    "architecture": [
+      "Parcel and freight options help customers choose the service that fits what they are sending.",
+      "The booking sequence brings the route and contact details together before checkout, allowing the customer to review the shipment information.",
+      "The timeline explains progress in stages, while the map gives the route a location people can recognise.",
+      "Tracking links, shipment documents and support options give customers ways to keep the information or ask a follow-up question."
     ],
+    "screens": [
+      {
+        "name": "Landing Page",
+        "file": "globaledge_hero-landing-page_desktop.webp",
+        "desc": "Visitors can start with a shipping enquiry or look up an existing shipment.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Create Shipment",
+        "file": "globaledge_create-shipment_desktop.webp",
+        "desc": "The booking form brings the service, route and contact details together.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Live Tracking",
+        "file": "globaledge_shipment-tracking-full_desktop.webp",
+        "desc": "A timeline and map show the shipment’s progress in one view.",
+        "width": 2560,
+        "height": 2804
+      },
+      {
+        "name": "Tracking Map",
+        "file": "globaledge_shipment-tracking-map_desktop.webp",
+        "desc": "The larger map gives more space to the route and current location.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Registration",
+        "file": "globaledge_registration-form_desktop.webp",
+        "desc": "Account registration collects the information needed to get started.",
+        "width": 2560,
+        "height": 1600
+      },
+      {
+        "name": "Mobile Booking",
+        "file": "globaledge_create-shipment_mobile.webp",
+        "desc": "The booking form is rearranged for completing a shipment on a phone.",
+        "width": 1290,
+        "height": 2796
+      },
+      {
+        "name": "Mobile Tracking",
+        "file": "globaledge_shipment-tracking_mobile.webp",
+        "desc": "Phone tracking keeps the status and recent updates easy to check.",
+        "width": 1290,
+        "height": 2796
+      }
+    ],
+    "heroWidth": 2560,
+    "heroHeight": 1600
   },
+  {
+    "id": "505-state-street",
+    "title": "505 State Street",
+    "subtitle": "What’s yours, and what’s shared?",
+    "year": "2026",
+    "category": "Real estate",
+    "tags": [
+      "Real estate",
+      "Web design",
+      "Visual storytelling"
+    ],
+    "hero": "505-state-street-02.webp",
+    "description": "When I look at an apartment listing, I want to know which of those beautiful rooms I’d actually get the keys to. At 505 State Street in Brooklyn, the apartments and the building’s shared spaces needed separate introductions.",
+    "architecture": [
+      "The skyline gives the building a location before the interiors take over. It helps answer the first question: where would I actually be living?",
+      "The amenities section covers the shared side of the building. Keeping it separate from apartment features makes the offering easier to understand.",
+      "The neighbourhood photographs and map make the address less abstract. Visitors can look beyond the apartment and consider the area around it.",
+      "Enquiry and availability links sit alongside the property information, so the next step is there when someone is ready to take it."
+    ],
+    "screens": [
+      {
+        "name": "Opening composition",
+        "file": "505-state-street-01.webp",
+        "desc": "The opening introduces the building before taking visitors inside.",
+        "width": 1279,
+        "height": 553
+      },
+      {
+        "name": "Skyline introduction",
+        "file": "505-state-street-02.webp",
+        "desc": "A view of the skyline places the address in the wider city.",
+        "width": 1279,
+        "height": 718
+      },
+      {
+        "name": "Building amenities",
+        "file": "505-state-street-03.webp",
+        "desc": "Shared amenities show what residents have access to beyond their apartment.",
+        "width": 1276,
+        "height": 714
+      },
+      {
+        "name": "Apartment features",
+        "file": "505-state-street-04.webp",
+        "desc": "Apartment features help visitors work out whether the homes suit their needs.",
+        "width": 1279,
+        "height": 715
+      },
+      {
+        "name": "Interior statement",
+        "file": "505-state-street-05.webp",
+        "desc": "A larger interior photograph gives the room space to be seen properly.",
+        "width": 1279,
+        "height": 718
+      },
+      {
+        "name": "Living spaces",
+        "file": "505-state-street-06.webp",
+        "desc": "Living spaces show the proportions and details of the apartments.",
+        "width": 1279,
+        "height": 718
+      },
+      {
+        "name": "Neighbourhood and map",
+        "file": "505-state-street-07.webp",
+        "desc": "Neighbourhood photographs and a map help visitors get to know the area.",
+        "width": 1273,
+        "height": 718
+      },
+      {
+        "name": "View from the building",
+        "file": "505-state-street-08.webp",
+        "desc": "The view from the building adds another part of the picture of living here.",
+        "width": 1279,
+        "height": 718
+      }
+    ],
+    "color": "#8b785c",
+    "newProject": true,
+    "heroWidth": 1279,
+    "heroHeight": 718
+  },
+  {
+    "id": "dbi",
+    "title": "DBI",
+    "subtitle": "Where do you send a new assignment?",
+    "year": "2026",
+    "category": "Corporate",
+    "tags": [
+      "Corporate",
+      "Web design",
+      "Visual storytelling"
+    ],
+    "hero": "dbi-09.webp",
+    "description": "Someone arriving at DBI with a new assignment may already know the firm. I wanted that person to reach the enquiry form just as easily as a first-time visitor could find out what DBI does.",
+    "architecture": [
+      "A real project photograph gives the opening more context than a decorative background would. It shows the kind of setting the company works in.",
+      "The main message is short enough to read at a glance, leaving room for the image to explain the scale of the work.",
+      "The orange assignment button is the clearest action on the page. A visitor who already knows what they need does not have to work out where to begin."
+    ],
+    "screens": [
+      {
+        "name": "Corporate landing page",
+        "file": "dbi-09.webp",
+        "desc": "A project photograph, a short introduction and a visible assignment button give visitors a straightforward place to start.",
+        "width": 1279,
+        "height": 718
+      }
+    ],
+    "color": "#8b785c",
+    "newProject": true,
+    "heroWidth": 1279,
+    "heroHeight": 718
+  },
+  {
+    "id": "fruche",
+    "title": "Fruché",
+    "subtitle": "From a campaign photograph to a piece you can buy.",
+    "year": "2026",
+    "category": "Fashion",
+    "tags": [
+      "Fashion",
+      "Web design",
+      "Visual storytelling"
+    ],
+    "hero": "fruche-10.webp",
+    "description": "A fashion campaign makes you stop and look. Then you spot a piece you want, and the question changes to “Where can I get that?” I wanted both moments to feel at home on Fruché’s site.",
+    "architecture": [
+      "The opening campaign photograph sets the mood of the collection without asking visitors to read a long introduction first.",
+      "The brand story sits beside editorial photographs, giving the clothes a little more context than a product listing alone can provide.",
+      "The latest collection puts names and prices alongside each piece, making it easier to compare items that catch your eye.",
+      "Collection, account and bag links remain part of the main navigation, so the shopping route is easy to find."
+    ],
+    "screens": [
+      {
+        "name": "Campaign introduction",
+        "file": "fruche-10.webp",
+        "desc": "The campaign photograph introduces the collection before the shopping pages.",
+        "width": 1279,
+        "height": 712
+      },
+      {
+        "name": "Brand story",
+        "file": "fruche-11.webp",
+        "desc": "The brand story gives visitors some background to the clothes and imagery.",
+        "width": 1279,
+        "height": 718
+      },
+      {
+        "name": "Latest collection",
+        "file": "fruche-12.webp",
+        "desc": "Product names, photographs and prices make the latest pieces easy to browse.",
+        "width": 1279,
+        "height": 718
+      }
+    ],
+    "color": "#8b785c",
+    "newProject": true,
+    "heroWidth": 1279,
+    "heroHeight": 712
+  },
+  {
+    "id": "elalan",
+    "title": "ELALAN",
+    "subtitle": "A construction portfolio you can read through the buildings.",
+    "year": "2026",
+    "category": "Construction",
+    "tags": [
+      "Construction",
+      "Web design",
+      "Visual storytelling"
+    ],
+    "hero": "elalan-13.webp",
+    "description": "I’d rather see what a construction firm has built before I read its company history. ELALAN has enough work to let the buildings do the introductions.",
+    "architecture": [
+      "The architectural opening puts the company’s work in view immediately, rather than starting with a page of corporate background.",
+      "Separate introductions to the group businesses help explain a broad organisation in smaller, more understandable parts.",
+      "Team photographs show the people behind the finished projects. They give the company introduction a more personal side.",
+      "The project collection, client section and contact details let someone move from looking at the work to learning more about the company."
+    ],
+    "screens": [
+      {
+        "name": "Architectural opening",
+        "file": "elalan-13.webp",
+        "desc": "The opening puts the architecture at the centre of the company introduction.",
+        "width": 1279,
+        "height": 718
+      },
+      {
+        "name": "Company introduction",
+        "file": "elalan-14.webp",
+        "desc": "A closer introduction explains the company and the work it takes on.",
+        "width": 1279,
+        "height": 715
+      },
+      {
+        "name": "Group businesses",
+        "file": "elalan-15.webp",
+        "desc": "The group businesses are presented separately so visitors can understand the different parts of the organisation.",
+        "width": 1278,
+        "height": 718
+      },
+      {
+        "name": "People and delivery",
+        "file": "elalan-16.webp",
+        "desc": "Team photographs introduce the people behind the construction work.",
+        "width": 1279,
+        "height": 697
+      },
+      {
+        "name": "Project collection",
+        "file": "elalan-17.webp",
+        "desc": "Individual projects give visitors more buildings to explore.",
+        "width": 1279,
+        "height": 718
+      },
+      {
+        "name": "Clients and contact",
+        "file": "elalan-18.webp",
+        "desc": "Client information and contact details help visitors continue their research or get in touch.",
+        "width": 1279,
+        "height": 715
+      }
+    ],
+    "color": "#8b785c",
+    "newProject": true,
+    "heroWidth": 1279,
+    "heroHeight": 718
+  },
+  {
+    "id": "fyn",
+    "title": "FYN",
+    "subtitle": "A table in Cape Town.",
+    "year": "2026",
+    "category": "Dining",
+    "tags": [
+      "Dining",
+      "Web design",
+      "Visual storytelling"
+    ],
+    "hero": "fyn-19.webp",
+    "description": "I wanted the first few seconds on FYN’s site to feel a little like walking into the dining room. But if you’ve already decided where to eat, you should be able to go straight to reservations.",
+    "architecture": [
+      "The food leads the opening, with restaurant navigation and reservations close by for visitors who already know they want to book.",
+      "The ingredient story gives some background to the dishes. It adds meaning to the photographs instead of simply adding more pictures.",
+      "Interior views help guests imagine the room around the meal, from the overall space to smaller details of the setting.",
+      "Recognition is grouped into its own section, where visitors can read it after getting to know the restaurant itself."
+    ],
+    "screens": [
+      {
+        "name": "Restaurant introduction",
+        "file": "fyn-19.webp",
+        "desc": "The food leads the introduction, with a route to reservations nearby.",
+        "width": 1279,
+        "height": 709
+      },
+      {
+        "name": "Ingredient story",
+        "file": "fyn-20.webp",
+        "desc": "Ingredients add context to the restaurant’s approach to food.",
+        "width": 1279,
+        "height": 715
+      },
+      {
+        "name": "Culinary approach",
+        "file": "fyn-21.webp",
+        "desc": "A closer look at the thinking behind the dishes.",
+        "width": 1279,
+        "height": 718
+      },
+      {
+        "name": "Food presentation",
+        "file": "fyn-22.webp",
+        "desc": "The presentation of a dish gets its own space in the restaurant story.",
+        "width": 1279,
+        "height": 705
+      },
+      {
+        "name": "The restaurant space",
+        "file": "fyn-23.webp",
+        "desc": "A wider photograph shows the room around the dining experience.",
+        "width": 1279,
+        "height": 718
+      },
+      {
+        "name": "Interior atmosphere",
+        "file": "fyn-24.webp",
+        "desc": "Interior details give guests a better feel for the setting.",
+        "width": 1279,
+        "height": 715
+      },
+      {
+        "name": "Recognition",
+        "file": "fyn-25.webp",
+        "desc": "The restaurant’s recognition is collected in one place.",
+        "width": 1279,
+        "height": 715
+      }
+    ],
+    "color": "#8b785c",
+    "newProject": true,
+    "heroWidth": 1279,
+    "heroHeight": 709
+  },
+  {
+    "id": "delborough",
+    "title": "The Delborough Lagos",
+    "subtitle": "A look inside The Delborough, Lagos.",
+    "year": "2026",
+    "category": "Hospitality",
+    "tags": [
+      "Hospitality",
+      "Web design",
+      "Visual storytelling"
+    ],
+    "hero": "delborough-26.webp",
+    "description": "A guest coming to Lagos for two nights has practical questions. Which room should I book? Where can I eat? What’s included in my stay? Those questions shaped the way I grouped the hotel’s photographs and information.",
+    "architecture": [
+      "Rooms and suites are shown as individual options, so visitors can spend time with the accommodation that interests them.",
+      "Dining and rooftop sections give guests a look at the places they might use during their stay.",
+      "Bistro and spa content broadens the picture of the hotel, especially for visitors whose plans go beyond an overnight booking.",
+      "Contact information and booking links give visitors a clear next step after they have explored the property."
+    ],
+    "screens": [
+      {
+        "name": "Guest experience",
+        "file": "delborough-26.webp",
+        "desc": "An introduction to the hotel and the kind of stay guests can expect.",
+        "width": 1279,
+        "height": 717
+      },
+      {
+        "name": "Hotel introduction",
+        "file": "delborough-27.webp",
+        "desc": "Interior photographs and reservation details help visitors get to know the property.",
+        "width": 1279,
+        "height": 715
+      },
+      {
+        "name": "Rooms and suites",
+        "file": "delborough-28.webp",
+        "desc": "Rooms and suites are shown individually so guests can explore their options.",
+        "width": 1279,
+        "height": 718
+      },
+      {
+        "name": "Facilities",
+        "file": "delborough-29.webp",
+        "desc": "The facilities section shows more of what guests can use during a stay.",
+        "width": 1279,
+        "height": 717
+      },
+      {
+        "name": "Dining and rooftop",
+        "file": "delborough-30.webp",
+        "desc": "Dining and rooftop spaces introduce places to spend time beyond the room.",
+        "width": 1276,
+        "height": 708
+      },
+      {
+        "name": "Bistro and spa",
+        "file": "delborough-31.webp",
+        "desc": "The bistro and spa add to the picture of the hotel’s offering.",
+        "width": 1279,
+        "height": 718
+      },
+      {
+        "name": "Contact and navigation",
+        "file": "delborough-32.webp",
+        "desc": "Contact details and page links bring the main information together.",
+        "width": 1279,
+        "height": 715
+      }
+    ],
+    "color": "#8b785c",
+    "newProject": true,
+    "heroWidth": 1279,
+    "heroHeight": 717
+  }
 ];

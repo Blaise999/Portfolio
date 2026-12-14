@@ -1,0 +1,8 @@
+"use client";
+import {useEffect,useRef} from 'react';
+import {usePathname} from 'next/navigation';
+const respectsPrivacy=()=>navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true;
+export default function VisitorTracker(){const pathname=usePathname(),last=useRef(null);
+ useEffect(()=>{if(!pathname||pathname.startsWith('/dashboard')||pathname.startsWith('/privacy')||respectsPrivacy()||last.current===pathname)return;last.current=pathname;const event={id:crypto.randomUUID(),path:pathname,referrer:document.referrer};let tries=0,cancelled=false,timer;const send=()=>{if(cancelled)return;tries++;fetch('/api/track',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(event),keepalive:true}).then(r=>{if(r.status>=500&&tries<3&&!cancelled)timer=setTimeout(send,tries*3000);}).catch(()=>{if(tries<3&&!cancelled)timer=setTimeout(send,tries*3000);});};send();return()=>{cancelled=true;clearTimeout(timer);last.current=null;};},[pathname]);
+ useEffect(()=>{const record=(kind,project)=>{if(respectsPrivacy()||pathname?.startsWith('/dashboard'))return;fetch('/api/track',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:crypto.randomUUID(),path:pathname,event:kind,project,referrer:document.referrer}),keepalive:true}).catch(()=>{});};const click=e=>{const el=e.target.closest?.('[data-track]');if(el)record(el.dataset.track,el.dataset.project);};const custom=e=>{if(e.detail?.event==='enquiry_accepted')record('enquiry_accepted');};document.addEventListener('click',click);window.addEventListener('portfolio-conversion',custom);return()=>{document.removeEventListener('click',click);window.removeEventListener('portfolio-conversion',custom);};},[pathname]);return null;
+}
