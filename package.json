@@ -3,28 +3,31 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "next lint",
-    "type-check": "tsc --noEmit --pretty false"
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
+    "type-check": "tsc --noEmit --pretty false",
+    "cf:build": "opennextjs-cloudflare build",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
   },
   "dependencies": {
-    "@next/font": "^14.2.0",
-    "express": "^5.2.1",
-    "framer-motion": "^11.0.0",
-    "lucide-react": "^0.383.0",
-    "next": "^14.2.0",
-    "react": "^18.3.0",
-    "react-dom": "^18.3.0"
+    "framer-motion": "^12.40.0",
+    "lucide-react": "^0.545.0",
+    "next": "^15.5.29",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "@opennextjs/cloudflare": "1.21.0"
   },
   "devDependencies": {
-    "@types/node": "^25.6.0",
+    "@types/node": "^22.0.0",
     "@types/react": "^19.2.14",
     "autoprefixer": "^10.4.0",
     "postcss": "^8.4.0",
     "tailwindcss": "^3.4.0",
-    "typescript": "^6.0.3"
+    "typescript": "~5.9.3",
+    "wrangler": "^4.160.1",
+    "@types/react-dom": "^19.0.0"
   },
   "description": "**If you can imagine it, we can build it.**",
   "main": "tailwind.config.js",
@@ -38,5 +41,8 @@
   "bugs": {
     "url": "https://github.com/Blaise999/Portfolio/issues"
   },
-  "homepage": "https://github.com/Blaise999/Portfolio#readme"
+  "homepage": "https://github.com/Blaise999/Portfolio#readme",
+  "engines": {
+    "node": ">=22"
+  }
 }
