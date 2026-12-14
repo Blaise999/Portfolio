@@ -51,3 +51,19 @@ html[data-edition=night]{--paper:#1c2621;--ink:#e8e5d9;--muted:#b3bcaf;--line:#4
 .immersive-copy h1{letter-spacing:-.045em;line-height:1.02}
 .chapter-header h3,.section-heading h2,.case-heading h1{letter-spacing:-.04em;line-height:1.04}
 .chapter-writing h4{font-family:'Newsreader',Georgia,serif;font-size:21px;letter-spacing:-.015em;text-transform:none;font-weight:550}
+
+/* Keep the artwork visible while giving the text a dark backdrop. */
+.landscape-shade{background:linear-gradient(90deg,rgba(5,20,17,.64),transparent 85%),linear-gradient(0deg,rgba(5,20,17,.85),transparent 90%)}
+:is(.editorial,.standalone-case) :is(h1,h2,h3,h4,p,summary,button,a,li):not(.signature,.brand-logo){font-family:'Source Sans 3',Arial,sans-serif}
+:is(.editorial,.standalone-case) :is(h1,h2,h3,h4),.editorial .immersive-copy h1{font-family:'Source Sans 3',Arial,sans-serif;font-weight:650;letter-spacing:-.025em;line-height:1.09}
+:is(.editorial,.standalone-case) :is(h1,h2,h3) em{font:inherit}
+.editorial .immersive-copy{color:white}
+.editorial .immersive-copy h1{font-size:clamp(44px,9vw,132px);margin:12px 0}
+.editorial .immersive-copy>p:not(.hero-skills):not(.hero-availability){font:450 clamp(18px,1.65vw,24px)/1.4 'Source Sans 3',Arial,sans-serif;max-width:42ch;margin:16px 0;text-wrap:pretty}
+.editorial .hero-enter{font-size:16px;font-weight:600}
+.editorial .hero-opportunities{flex-wrap:wrap;gap:6px 24px}
+.editorial .chapter-writing section{grid-column:1/-1}
+.editorial :is(.chapter-writing,.studio-copy,.hire-grid,.section-heading,.featured-links,.stack-groups) p,.standalone-case .case-overview p{font-size:clamp(17px,1.25vw,20px);line-height:1.55;letter-spacing:normal}
+.editorial .chapter-writing p{color:var(--ink)}
+.editorial .immersive-copy>.eyebrow{font-size:14px}
+@media(max-width:650px){.editorial .hero-enter{font-size:14px}.editorial .hero-opportunities{gap:4px 15px}.editorial .immersive-copy h1{font-size:14vw}.landscape-shade{background:linear-gradient(0deg,#071612ee,#07161299 55%,transparent)}}
